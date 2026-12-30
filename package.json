@@ -60,6 +60,7 @@
     ],
     "mac": {
       "category": "public.app-category.arcade-games",
+      "artifactName": "${productName}-${version}-${arch}.${ext}",
       "target": [
         "dmg",
         "zip"
