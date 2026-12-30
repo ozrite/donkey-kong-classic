@@ -210,7 +210,7 @@ No account, telemetry, analytics, or network connection is required to play.
 | No sound on the first screen | Press a key once to unlock WebAudio, then check **M** and **Game → Mute Sound**. |
 | Gamepad is not detected | Connect it before launching, then press any gamepad button once. |
 | The game pauses unexpectedly | Losing window focus automatically pauses gameplay; press **Esc**, **P**, or **Resume**. |
-| `npm ci` cannot install Electron | Check Node.js 20+, your network/proxy settings, and npm's install-script permissions. |
+| `npm ci` cannot install Electron | Check Node.js 22.12+, your network/proxy settings, and npm's install-script permissions. |
 
 Still stuck? **[Open a bug report](https://github.com/ozrite/donkey-kong-classic/issues/new?template=bug_report.yml)** with your OS, game version, and steps to reproduce.
 
