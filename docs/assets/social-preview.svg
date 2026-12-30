@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080a1c"/><stop offset=".55" stop-color="#11152f"/><stop offset="1" stop-color="#240f2b"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff7587"/><stop offset="1" stop-color="#d82e50"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffe66d"/><stop offset="1" stop-color="#ff9f43"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#7b86d8" stroke-opacity=".08"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity=".6"/></filter>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <circle cx="1080" cy="100" r="180" fill="#a33c78" opacity=".08"/>
+  <circle cx="150" cy="610" r="260" fill="#4053b8" opacity=".08"/>
+  <g fill="#fff">
+    <circle cx="65" cy="72" r="2" opacity=".6"/><circle cx="260" cy="48" r="1.5" opacity=".8"/><circle cx="540" cy="78" r="2" opacity=".45"/><circle cx="755" cy="45" r="2" opacity=".8"/><circle cx="1000" cy="55" r="2" opacity=".5"/><circle cx="1190" cy="160" r="1.5" opacity=".7"/>
+  </g>
+  <!-- distant skyline -->
+  <g fill="#111b38" stroke="#293963" stroke-width="2" opacity=".9">
+    <path d="M0 440V280h100v160M110 440V335h90v105M210 440V245h115v195M335 440V315h80v125M425 440V270h100v170M535 440V350h90v90M635 440V290h105v150M750 440V330h85v110M845 440V250h115v190M970 440V320h80v120M1060 440V275h100v165M1170 440V340h110v100"/>
+  </g>
+  <g fill="#ffd166" opacity=".45">
+    <path d="M230 275h12v12h-12zM260 275h12v12h-12zM290 305h12v12h-12zM448 298h12v12h-12zM480 330h12v12h-12zM870 280h12v12h-12zM905 310h12v12h-12zM1090 305h12v12h-12zM1120 340h12v12h-12z"/>
+  </g>
+  <!-- girders -->
+  <g filter="url(#shadow)">
+    <path d="M-40 455L900 355l4 40L-36 495z" fill="#bd2647" stroke="#ff6b80" stroke-width="4"/>
+    <path d="M350 535l970-98 4 40-970 98z" fill="#bd2647" stroke="#ff6b80" stroke-width="4"/>
+    <path d="M-20 468L890 372M-10 484L900 388M370 548l930-94M380 565l930-94" stroke="#67182e" stroke-width="5" stroke-dasharray="22 14"/>
+  </g>
+  <!-- ladder -->
+  <g stroke="#6ee7ff" stroke-width="8"><path d="M742 333v154M792 328v154"/><path d="M742 350l50-5M742 378l50-5M742 406l50-5M742 434l50-5M742 462l50-5" stroke-width="5"/></g>
+  <!-- DK pixel gorilla -->
+  <g transform="translate(850 105) scale(2.1)" filter="url(#shadow)">
+    <path fill="#6f381f" d="M38 22h64v12h14v74H96v20H42v-20H20V46h10V30h8z"/>
+    <path fill="#a96032" d="M38 36h60v48H38zM26 52H8v52h20V90h18V62H26zM102 52h18v52h-20V90H94V62h8z"/>
+    <path fill="#e3ad72" d="M42 54h52v42H42zM54 100h30v22H54z"/>
+    <path fill="#231b20" d="M48 48h12v10H48zM78 48h12v10H78zM60 76h22v8H60z"/>
+    <path fill="#ed3f4e" d="M62 104h18v10l-4 28H66l-4-28z"/>
+    <path fill="#ffe66d" d="M69 115h5v12h-5z"/>
+    <path fill="#6f381f" d="M26 124h32v16H20v-10zM84 124h32v16H90v-10z"/>
+  </g>
+  <!-- barrel -->
+  <g transform="translate(700 335) rotate(-7)" filter="url(#shadow)"><ellipse cx="0" cy="0" rx="38" ry="38" fill="#6f391f" stroke="#dc9354" stroke-width="5"/><ellipse rx="28" ry="28" fill="#a85c2e" stroke="#f3b570" stroke-width="4"/><ellipse rx="16" ry="16" fill="#bd733c"/><path d="M-29-18L29 18M-29 18L29-18" stroke="#6f391f" stroke-width="5"/></g>
+  <!-- Jumpman -->
+  <g transform="translate(520 420) scale(1.25)" filter="url(#shadow)">
+    <path fill="#f04452" d="M12 0h36v8h10v10H8V8h4zM4 52h48v22H4z"/><path fill="#ffd0a0" d="M12 18h34v28H12zM46 26h12v10H46z"/><path fill="#24203a" d="M34 24h8v8h-8zM36 38h16v6H36z"/><path fill="#29a8e0" d="M12 58h32v42H12zM4 72h12v30H4zM44 72h12v30H44z"/><path fill="#ffd166" d="M18 62h6v6h-6zM34 62h6v6h-6z"/><path fill="#5b321f" d="M8 100h20v10H2v-6zM34 100h20v10H28v-6z"/>
+  </g>
+  <!-- logo -->
+  <g font-family="Courier New,monospace" font-weight="900">
+    <text x="58" y="106" font-size="19" letter-spacing="7" fill="#70d6ff">A MODERN ARCADE TRIBUTE</text>
+    <text x="54" y="190" font-size="70" letter-spacing="-3" fill="#160912" stroke="#160912" stroke-width="12">DONKEY KONG</text>
+    <text x="54" y="190" font-size="70" letter-spacing="-3" fill="url(#red)">DONKEY KONG</text>
+    <text x="58" y="250" font-size="50" letter-spacing="14" fill="url(#gold)">CLASSIC</text>
+    <text x="60" y="286" font-size="17" letter-spacing="5" fill="#d5dcff">ELECTRON EDITION</text>
+  </g>
+  <!-- badges -->
+  <g font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <g><rect x="58" y="320" width="150" height="42" rx="21" fill="#24345a" stroke="#5577b9"/><text x="133" y="347" fill="#fff">8 CHAPTERS</text></g>
+    <g><rect x="220" y="320" width="170" height="42" rx="21" fill="#24345a" stroke="#5577b9"/><text x="305" y="347" fill="#fff">ENDLESS MODE</text></g>
+    <g><rect x="402" y="320" width="138" height="42" rx="21" fill="#24345a" stroke="#5577b9"/><text x="471" y="347" fill="#fff">GAMEPAD</text></g>
+  </g>
+  <rect x="50" y="566" width="1180" height="1" fill="#536087" opacity=".5"/>
+  <text x="58" y="606" font-family="Arial,sans-serif" font-size="17" fill="#9ba8d4">macOS   •   Windows   •   Linux</text>
+  <text x="1220" y="606" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#e0e6ff">Developed &amp; built by <tspan font-weight="700" fill="#ff9ac5">Asad Rashid</tspan></text>
+</svg>

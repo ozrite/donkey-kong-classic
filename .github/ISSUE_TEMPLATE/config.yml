@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Downloads and installation
+    url: https://github.com/ozrite/donkey-kong-classic#download--install
+    about: Start here for download links and platform-specific installation help.
+  - name: Contribution guide
+    url: https://github.com/ozrite/donkey-kong-classic/blob/main/CONTRIBUTING.md
+    about: Read the development and testing workflow before opening a pull request.

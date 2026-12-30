@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:"
+    />
+    <title>Donkey Kong Classic</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header id="menuBar" aria-label="Game menu bar">
+        <div class="brand" aria-hidden="true">DK</div>
+
+        <nav class="menus" aria-label="Game commands">
+          <div class="menu">
+            <button class="menu-title" type="button" aria-haspopup="true" aria-expanded="false">Game</button>
+            <div class="dropdown" role="menu">
+              <button type="button" role="menuitem" data-action="new-game">New Game <kbd>⌘N</kbd></button>
+              <button type="button" role="menuitem" data-action="endless">Endless Run <kbd>⌘E</kbd></button>
+              <button type="button" role="menuitem" data-action="restart">Restart Chapter <kbd>⌘⇧R</kbd></button>
+              <button type="button" role="menuitem" data-action="toggle-pause">Pause / Resume <kbd>Esc</kbd></button>
+              <hr />
+              <button type="button" role="menuitem" data-action="show-chapters">Chapter Select <kbd>⌘S</kbd></button>
+            </div>
+          </div>
+
+          <div class="menu">
+            <button class="menu-title" type="button" aria-haspopup="true" aria-expanded="false">View</button>
+            <div class="dropdown" role="menu">
+              <button type="button" role="menuitem" data-action="toggle-fullscreen">Toggle Full Screen</button>
+            </div>
+          </div>
+
+          <div class="menu">
+            <button class="menu-title" type="button" aria-haspopup="true" aria-expanded="false">Help</button>
+            <div class="dropdown" role="menu">
+              <button type="button" role="menuitem" data-action="show-help">How to Play <kbd>F1</kbd></button>
+              <button type="button" role="menuitem" data-action="show-chapters">Chapter Details <kbd>F2</kbd></button>
+              <button type="button" role="menuitem" data-action="show-credits">Credits — Asad Rashid</button>
+            </div>
+          </div>
+        </nav>
+
+        <button id="pauseButton" class="pause-button" type="button" data-action="toggle-pause">
+          <span id="pauseIcon">Ⅱ</span><span id="pauseLabel">Pause</span><kbd>Esc</kbd>
+        </button>
+      </header>
+
+      <div id="stage">
+        <canvas id="game" width="800" height="680" tabindex="0"></canvas>
+      </div>
+    </div>
+    <noscript>This game requires JavaScript.</noscript>
+    <script src="levels.js"></script>
+    <script src="game.js"></script>
+    <script src="menu-ui.js"></script>
+  </body>
+</html>

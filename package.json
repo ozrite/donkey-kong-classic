@@ -1,0 +1,90 @@
+{
+  "name": "donkey-kong-classic",
+  "productName": "Donkey Kong Classic",
+  "version": "1.0.0",
+  "description": "A polished eight-chapter arcade tribute with Endless Run, built with HTML5 Canvas and Electron. Free, offline, and open source.",
+  "main": "main.js",
+  "author": {
+    "name": "Asad Rashid",
+    "url": "https://github.com/ozrite"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/ozrite/donkey-kong-classic#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ozrite/donkey-kong-classic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ozrite/donkey-kong-classic/issues"
+  },
+  "keywords": [
+    "arcade",
+    "canvas-game",
+    "desktop-game",
+    "donkey-kong",
+    "electron",
+    "game",
+    "html5",
+    "javascript",
+    "open-source",
+    "platformer"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node tools/smoke-test.js",
+    "test:ui": "node tools/ui-test.js",
+    "dist": "electron-builder",
+    "dist:mac": "electron-builder --mac",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.asad.donkeykongclassic",
+    "productName": "Donkey Kong Classic",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.arcade-games",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "hardenedRuntime": true
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    },
+    "linux": {
+      "category": "Game",
+      "target": [
+        "AppImage",
+        "deb",
+        "tar.gz"
+      ],
+      "maintainer": "Asad Rashid <ozrite@users.noreply.github.com>"
+    }
+  }
+}

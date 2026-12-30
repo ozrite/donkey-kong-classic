@@ -1,0 +1,20 @@
+name: Feature or level idea
+description: Suggest an improvement, accessibility option, or original chapter
+title: '[Idea]: '
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like to see, and what problem would it solve for players?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional. Is there another way to achieve the same result?
+  - type: markdown
+    attributes:
+      value: Please propose only original artwork, audio, levels, and code. Do not attach commercial Nintendo assets.
